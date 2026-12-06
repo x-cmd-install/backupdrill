@@ -14,12 +14,12 @@ x install cli
 
 ## Code insight
 
-Total: **23,882** lines of code across **90** files in the top 5 languages.
+Total: **27,332** lines of code across **99** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 11,333 | 664 | 725 | 49 |
-| TypeScript | 11,265 | 2,234 | 600 | 34 |
+| JavaScript | 13,410 | 766 | 844 | 56 |
+| TypeScript | 12,638 | 2,502 | 666 | 36 |
 | Yaml | 539 | 117 | 133 | 3 |
 | Sql | 304 | 29 | 34 | 2 |
 | Sh | 216 | 77 | 32 | 2 |
@@ -32,22 +32,22 @@ Total: **23,882** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10 · **Forks**: 1 · **Open issues**: 1 · **Contributors**: 2
+- **Stars**: 10 · **Forks**: 1 · **Open issues**: 3 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 75 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 194
+- **Releases**: 0 · **Merged PRs**: 82 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 240
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 19 | 0 | 0 | 0 | 19 |
-| last60d | 2026-10-06 | 0 | 68 | 0 | 0 | 1 | 68 |
-| 90d | 2026-09-06 | 0 | 70 | 0 | 0 | 1 | 87 |
-| last180d | 2026-06-08 | 0 | 75 | 0 | 0 | 1 | 183 |
-| 360d | 2025-12-10 | 0 | 75 | 0 | 0 | 1 | 183 |
-| last720d | 2024-12-15 | 0 | 75 | 0 | 0 | 1 | 194 |
+| 30d | 2026-11-06 | 0 | 23 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 0 | 75 | 2 | 0 | 3 | 0 |
+| 90d | 2026-09-07 | 0 | 77 | 2 | 0 | 3 | 0 |
+| last180d | 2026-06-09 | 0 | 82 | 2 | 0 | 3 | 0 |
+| 360d | 2025-12-11 | 0 | 82 | 2 | 0 | 3 | 0 |
+| last720d | 2024-12-16 | 0 | 82 | 2 | 0 | 3 | 240 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for cli lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:55:31Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:54:05Z._
