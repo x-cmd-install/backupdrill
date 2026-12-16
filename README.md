@@ -14,12 +14,12 @@ x install cli
 
 ## Code insight
 
-Total: **37,014** lines of code across **118** files in the top 5 languages.
+Total: **37,285** lines of code across **118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 18,475 | 986 | 1,069 | 66 |
-| TypeScript | 17,255 | 3,404 | 960 | 45 |
+| JavaScript | 18,675 | 999 | 1,072 | 66 |
+| TypeScript | 17,326 | 3,416 | 968 | 45 |
 | Yaml | 539 | 117 | 133 | 3 |
 | Sql | 304 | 29 | 34 | 2 |
 | Sh | 216 | 77 | 32 | 2 |
@@ -36,18 +36,18 @@ Total: **37,014** lines of code across **118** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 112 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 400
+- **Releases**: 0 · **Merged PRs**: 113 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 409
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 44 | 0 | 0 | 2 | 158 |
-| last60d | 2026-10-16 | 0 | 99 | 0 | 0 | 2 | 209 |
-| 90d | 2026-09-16 | 0 | 107 | 0 | 0 | 3 | 223 |
-| last180d | 2026-06-18 | 0 | 112 | 0 | 0 | 3 | 334 |
-| 360d | 2025-12-20 | 0 | 112 | 0 | 0 | 3 | 334 |
-| last720d | 2024-12-25 | 0 | 112 | 0 | 0 | 3 | 400 |
+| 30d | 2026-11-16 | 0 | 45 | 0 | 0 | 2 | 166 |
+| last60d | 2026-10-17 | 0 | 98 | 0 | 0 | 2 | 217 |
+| 90d | 2026-09-17 | 0 | 108 | 0 | 0 | 3 | 231 |
+| last180d | 2026-06-19 | 0 | 113 | 0 | 0 | 3 | 342 |
+| 360d | 2025-12-21 | 0 | 113 | 0 | 0 | 3 | 342 |
+| last720d | 2024-12-26 | 0 | 113 | 0 | 0 | 3 | 409 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for cli lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:21:05Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:40:58Z._
